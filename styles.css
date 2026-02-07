@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: pink;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* Card */
+#container {
+  background: #fff0f5;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 20px hotpink;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  position: relative;
+}
+
+#container:hover {
+  box-shadow: 0 0 45px hotpink;
+  transform: scale(1.02);
+}
+
+/* Buttons */
+button {
+  padding: 12px 22px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  color: white;
+}
+
+/* YES button */
+#yesBtn {
+  background: #ff4d88; /* pinkish red */
+}
+
+/* NO button */
+#noBtn {
+  background: #ff6f91; /* lighter pink */
+}
+
+/* Button hover */
+button:hover {
+  opacity: 0.9;
+}
+.confetti {
+  position: fixed;
+  top: -10px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
